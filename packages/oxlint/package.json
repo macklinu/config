@@ -59,7 +59,7 @@
     "typecheck": "tsc --noEmit"
   },
   "peerDependencies": {
-    "@effect/tsgo": "^0.67.3",
+    "@effect/tsgo": "^0.67.3 || ^0.74.1",
     "effect": ">=4.0.0-0 <5.0.0",
     "oxlint": ">=1.91.0 <2.0.0",
     "oxlint-tsgolint": "^7.0.2005",
@@ -77,10 +77,10 @@
     }
   },
   "devDependencies": {
-    "@effect/tsgo": "0.67.3",
-    "effect": "4.1.2",
-    "oxlint": "1.91.0",
-    "oxlint-tsgolint": "7.0.2005",
+    "@effect/tsgo": "0.74.1",
+    "effect": "4.1.7",
+    "oxlint": "1.95.0",
+    "oxlint-tsgolint": "7.0.2009",
     "typescript": "7.0.2"
   }
 }

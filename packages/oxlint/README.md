@@ -33,10 +33,10 @@ Run `pnpm exec oxlint` and `pnpm exec tsc --noEmit` separately.
 Install this tested combination, or check [supported versions](https://github.com/Effect-TS/tsgo#supported-package-versions) before upgrading the tools together:
 
 ```sh
-pnpm add -D --save-exact @effect/tsgo@0.67.3 oxlint@1.91.0 oxlint-tsgolint@7.0.2005
+pnpm add -D --save-exact @effect/tsgo@0.74.1 oxlint@1.95.0 oxlint-tsgolint@7.0.2009
 ```
 
-Tested with `effect@4.1.2` and `typescript@7.0.2`. Keep Effect as an application dependency.
+Tested with `effect@4.1.7` and `typescript@7.0.2`. Keep Effect as an application dependency.
 
 ```ts
 import { compose } from '@macklinu/oxlint-config'

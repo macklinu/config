@@ -16,7 +16,7 @@
     "@macklinu/prettier-config": "workspace:*",
     "eslint": "^9.39.1",
     "lefthook": "^2.2.2",
-    "oxlint": "1.91.0",
+    "oxlint": "1.95.0",
     "prettier": "^3.7.4",
     "typescript": "^7.0.2",
     "vitest": "^4.0.15"

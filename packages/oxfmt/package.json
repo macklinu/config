@@ -35,10 +35,10 @@
     "typecheck": "tsc --noEmit"
   },
   "peerDependencies": {
-    "oxfmt": "^0.77.0"
+    "oxfmt": "^0.77.0 || ^0.80.0"
   },
   "devDependencies": {
-    "oxfmt": "0.77.0",
+    "oxfmt": "0.80.0",
     "typescript": "7.0.2"
   }
 }

@@ -35,7 +35,7 @@
     "typecheck": "tsc --noEmit"
   },
   "peerDependencies": {
-    "oxfmt": "^0.77.0 || ^0.80.0 || ^0.84.0"
+    "oxfmt": "^0.84.0"
   },
   "devDependencies": {
     "oxfmt": "0.84.0",

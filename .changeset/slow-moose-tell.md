@@ -1,5 +1,5 @@
 ---
-'@macklinu/oxfmt-config': minor
+'@macklinu/oxfmt-config': major
 ---
 
-Add support for Oxfmt 0.84 while retaining support for 0.77 and 0.80. The preset options are unchanged.
+Require Oxfmt 0.84.x and drop support for 0.77 and 0.80. To upgrade, install `oxfmt@^0.84.0` alongside the new preset version. No changes to `oxfmt.config.ts` are needed.

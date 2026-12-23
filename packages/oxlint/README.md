@@ -33,10 +33,10 @@ Run `pnpm exec oxlint` and `pnpm exec tsc --noEmit` separately.
 Install this tested combination, or check [supported versions](https://github.com/Effect-TS/tsgo#supported-package-versions) before upgrading the tools together:
 
 ```sh
-pnpm add -D --save-exact @effect/tsgo@0.74.1 oxlint@1.95.0 oxlint-tsgolint@7.0.2009
+pnpm add -D --save-exact @effect/tsgo@0.79.0 oxlint@1.98.0 oxlint-tsgolint@7.1.2000
 ```
 
-Tested with `effect@4.1.7` and `typescript@7.0.2`. Keep Effect as an application dependency.
+Tested with `effect@4.2.1` and `typescript@7.1.2`. Keep Effect as an application dependency. The Effect wrapper in `@effect/tsgo@0.79.0` supports Oxlint 1.97 and 1.98, not 1.99. Older supported `@effect/tsgo` versions still need their matching Oxlint and `oxlint-tsgolint` versions.
 
 ```ts
 import { compose } from '@macklinu/oxlint-config'
@@ -49,6 +49,8 @@ Choose one Effect preset:
 
 - `effect.recommended` enables correctness rules as errors and requires schema class brands, deterministic service keys, and class-based services.
 - `effect.strict` includes `recommended` and adds upstream strict refactoring and style checks as errors.
+
+With `@effect/tsgo@0.79.0`, both presets flag empty AI tool parameter structs. Use `Tool.EmptyParams` for a tool that takes no arguments. The strict preset also flags `Option.match` calls that a predicate, unwrapping helper, or `Option.toArray` can express directly.
 
 Set your lint script to `effect-tsgo oxlint`. The Effect layer enables type-aware mode; the wrapper runs patched tools without modifying `node_modules`. Editors that require stock Oxlint can use the [patch setup](https://github.com/Effect-TS/tsgo/blob/main/docs/README.md) instead.
 

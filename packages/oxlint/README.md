@@ -30,30 +30,21 @@ Run `pnpm exec oxlint` and `pnpm exec tsc --noEmit` separately.
 
 ## Effect
 
-Install this tested combination, or check [supported versions](https://github.com/Effect-TS/tsgo#supported-package-versions) before upgrading the tools together:
+Install a [compatible Effect lint toolchain](https://github.com/Effect-TS/tsgo#supported-package-versions):
 
 ```sh
-pnpm add -D --save-exact @effect/tsgo@0.74.1 oxlint@1.95.0 oxlint-tsgolint@7.0.2009
+pnpm add -D --save-exact @effect/tsgo@0.79.0 oxlint@1.98.0 oxlint-tsgolint@7.1.2000
 ```
 
-Tested with `effect@4.1.7` and `typescript@7.0.2`. Keep Effect as an application dependency.
+Keep `effect` as an application dependency. Add a preset to `oxlint.config.ts`:
 
 ```ts
 import { compose } from '@macklinu/oxlint-config'
-import * as effect from '@macklinu/oxlint-config/effect'
+import { recommended } from '@macklinu/oxlint-config/effect'
 
-export default compose(effect.recommended)
+export default compose(recommended)
 ```
 
-Choose one Effect preset:
+Use `recommended` for correctness checks or `strict` to add refactoring and style checks.
 
-- `effect.recommended` enables correctness rules as errors and requires schema class brands, deterministic service keys, and class-based services.
-- `effect.strict` includes `recommended` and adds upstream strict refactoring and style checks as errors.
-
-Set your lint script to `effect-tsgo oxlint`. The Effect layer enables type-aware mode; the wrapper runs patched tools without modifying `node_modules`. Editors that require stock Oxlint can use the [patch setup](https://github.com/Effect-TS/tsgo/blob/main/docs/README.md) instead.
-
-## Policy notes
-
-- Unsafe enum assignment checks require the Effect-patched engine. The stock `oxlint-tsgolint@7.0.2005` engine crashes on that rule.
-- Base correctness and suspicious categories also enable matching Effect rules. Unstable APIs and short-form `Effect.try` and `Effect.tryPromise` constructors remain allowed.
-- Unicorn's `no-array-callback-reference` and `no-array-method-this-argument` rules are disabled to allow Effect namespace calls.
+Run `pnpm exec effect-tsgo oxlint`. If your editor launches Oxlint directly, follow the [patch setup](https://github.com/Effect-TS/tsgo/blob/main/docs/README.md).

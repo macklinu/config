@@ -4,10 +4,10 @@ My [Oxfmt](https://oxc.rs/docs/guide/usage/formatter) configuration for TypeScri
 
 ## Setup
 
-Requires Oxfmt 0.84.x. Loading TypeScript configuration files requires Node 22.18+ (22.x) or 24+.
+Requires Oxfmt 0.84.x or 0.85.x. Loading TypeScript configuration files requires Node 22.18+ (22.x) or 24+.
 
 ```sh
-pnpm add -D @macklinu/oxfmt-config oxfmt@^0.84.0
+pnpm add -D @macklinu/oxfmt-config oxfmt@^0.85.0
 ```
 
 Create `oxfmt.config.ts` in your project root:

@@ -1,5 +1,11 @@
 # @macklinu/oxlint-config
 
+## 3.3.0
+
+### Minor Changes
+
+- bd7360e: Support `@effect/tsgo@0.81.0` with `oxlint@1.99.0` and `oxlint-tsgolint@7.1.2000`. Existing supported versions still work.
+
 ## 3.2.0
 
 ### Minor Changes

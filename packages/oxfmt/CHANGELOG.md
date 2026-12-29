@@ -1,5 +1,11 @@
 # @macklinu/oxfmt-config
 
+## 2.1.0
+
+### Minor Changes
+
+- bd7360e: Support Oxfmt 0.85.x alongside 0.84.x. No changes to `oxfmt.config.ts` are needed.
+
 ## 2.0.0
 
 ### Major Changes

@@ -4,7 +4,7 @@ import packageManifest from '../package.json' with { type: 'json' }
 
 import { NodeRuntime, NodeServices } from '@effect/platform-node'
 import { Effect } from 'effect'
-import { Command } from 'effect/unstable/cli'
+import { Command } from 'effect/cli'
 
 import { setup } from './program.js'
 

@@ -33,7 +33,7 @@ Run `pnpm exec oxlint` and `pnpm exec tsc --noEmit` separately.
 Install a [compatible Effect lint toolchain](https://github.com/Effect-TS/tsgo#supported-package-versions):
 
 ```sh
-pnpm add -D --save-exact @effect/tsgo@0.79.0 oxlint@1.98.0 oxlint-tsgolint@7.1.2000
+pnpm add -D --save-exact @effect/tsgo@0.81.0 oxlint@1.99.0 oxlint-tsgolint@7.1.2000
 ```
 
 Keep `effect` as an application dependency. Add a preset to `oxlint.config.ts`:
